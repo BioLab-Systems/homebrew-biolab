@@ -1,7 +1,7 @@
 # BioLab for Homebrew
 
-BioLab CLI is a [proprietary public preview](https://github.com/BioLab-Systems/biolab-cli-releases/blob/v0.0.1-preview.edc0344/LICENSE.md) for personal and internal evaluation.
-[Download the Apple silicon release](https://github.com/BioLab-Systems/biolab-cli-releases/releases/tag/v0.0.1-preview.edc0344) or install it with Homebrew.
+BioLab CLI is a [proprietary public preview](https://github.com/BioLab-Systems/biolab-cli-releases/blob/v0.2.0-preview.1/LICENSE.md) for personal and internal evaluation.
+[Download the Apple silicon release](https://github.com/BioLab-Systems/biolab-cli-releases/releases/tag/v0.2.0-preview.1) or install it with Homebrew.
 
 This preview supports Apple silicon Macs. The cask installs the signed and
 notarized CLI from the stapled DMG. It links `biolab` into Homebrew's bin
@@ -22,7 +22,7 @@ Homebrew adds BioLab’s tap and trusts only the named cask. No separate
 tap or trust command is needed. This preview comes from BioLab’s own tap.
 
 Run `biolab --version` to confirm the installation. The CLI prints
-`biolab 0.0.1`. Homebrew tracks the full version `0.0.1-preview.edc0344`.
+`biolab 0.2.0`. To upgrade an existing installation, run `brew upgrade --cask biolab`.
 
 See the [release instructions](https://github.com/BioLab-Systems/biolab-cli-releases)
 for manual verification and test environment limitations. Use `--test` and
